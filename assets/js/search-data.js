@@ -21,6 +21,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-robust-and-efficient-continual-model-merging-via-global-singular-subspace-separation-and-restoration-has-been-accepted-to-neurips-2026",
           title: 'Our paper “Robust and Efficient Continual Model Merging via Global Singular Subspace Separation...',
           description: "",
+          section: "News",},{id: "news-our-paper-lynq-loop-dynamics-aware-quantization-for-looped-reasoning-models-has-been-accepted-to-aaai-2027",
+          title: 'Our paper “LynQ: Loop-Dynamics Aware Quantization for Looped Reasoning Models” has been accepted...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
