@@ -24,6 +24,9 @@ ninja.data = [{
           section: "News",},{id: "news-our-paper-lynq-loop-dynamics-aware-quantization-for-looped-reasoning-models-has-been-accepted-to-aaai-2027-main-technical-track",
           title: 'Our paper “LynQ: Loop-Dynamics Aware Quantization for Looped Reasoning Models” has been accepted...',
           description: "",
+          section: "News",},{id: "news-our-preprint-tracking-evolving-subspaces-online-low-rank-recurrent-state-compression-for-hybrid-llms-is-now-available-on-arxiv",
+          title: 'Our preprint “Tracking Evolving Subspaces: Online Low-Rank Recurrent State Compression for Hybrid LLMs”...',
+          description: "",
           section: "News",},{
         id: 'social-email',
         title: 'email',
