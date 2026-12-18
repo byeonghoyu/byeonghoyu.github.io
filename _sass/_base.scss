@@ -1584,3 +1584,39 @@ figure.cover {
 .news .news-venue--aaai {
   color: #90caf9;
 }
+
+.publications .publication-venue--arxiv,
+.news .news-venue--arxiv {
+  color: #e57373;
+}
+
+.publications ol.bibliography li {
+  margin-bottom: 2.5rem;
+
+  .title {
+    color: var(--global-text-color);
+    font-weight: 400;
+    font-size: 1.1rem;
+    line-height: 1.45;
+  }
+
+  .author {
+    margin-top: 0.15rem;
+    font-size: 1rem;
+    line-height: 1.5;
+    color: #aaaaaa;
+
+    a,
+    strong {
+      color: inherit;
+    }
+
+    strong {
+      font-weight: 700;
+    }
+  }
+  .publication-venue {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+}

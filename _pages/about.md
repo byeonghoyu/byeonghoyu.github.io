@@ -37,7 +37,7 @@ I am a **PhD student in [Computer Science and Engineering](https://cse.postech.a
 
 I started my **PhD in 2024** and earned my **B.S. in [Computer Science and Engineering](https://cse.postech.ac.kr/csepostech/index.do) from [POSTECH](https://www.postech.ac.kr/)**. I was also an **exchange student at [Université de technologie de Troyes](https://www.utt.fr/), France**, in 2023.
 
-I am broadly interested in improving the efficiency and performance of AI models through approaches such as model compression and efficient inference. Recently, I have been particularly interested in reasoning in LLMs and how to improve it efficiently. My interests span large language models, looped language models, and spiking neural networks.
+I am broadly interested in improving the efficiency and performance of AI models, including through model compression and efficient inference. I am also interested in reasoning in LLMs and how to improve it efficiently. More broadly, I explore how different model architectures—from standard Transformers to looped models and linear-attention models—can be designed and optimized to achieve these goals.
 
 {% comment %} Write your biography here. Tell the world about yourself. Link to your favorite subreddit. You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 
